@@ -23,6 +23,12 @@
         <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
         <techLevel>Medieval</techLevel>
         <fixedName>College of Winterhold</fixedName>
+        <fixedIdeo>true</fixedIdeo>
+        <hiddenIdeo>true</hiddenIdeo>
+        <ideoName>College of Winterhold</ideoName>
+        <forcedMemes>
+            <li MayRequire="Ludeon.RimWorld.Ideology">Structure_Ideological</li>
+        </forcedMemes>
 
         <backstoryFilters>
             <li>
